@@ -332,14 +332,19 @@ namespace PizzaApp
 
         }
 
-        private void ButtonEditForm_Click(object sender, EventArgs e)
-        {
+        private void EditForm() {
             GroupBoxSize.Enabled = true;
             GroupBoxCrustType.Enabled = true;
             GroupBoxToppings.Enabled = true;
             GroupBoxWhereToEat.Enabled = true;
             ButtonOrderPizza.Enabled = true;
             ButtonEditForm.Enabled = false;
+
+        }
+
+        private void ButtonEditForm_Click(object sender, EventArgs e)
+        {
+            EditForm();
         }
 
         private void ResetForm(){
@@ -350,6 +355,7 @@ namespace PizzaApp
         }
         private void ButtonResetForm_Click(object sender, EventArgs e)
         {
+            EditForm();
             ResetForm();
         }
 
