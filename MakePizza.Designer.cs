@@ -62,11 +62,14 @@
             this.ButtonOrderPizza = new System.Windows.Forms.Button();
             this.ButtonClose = new System.Windows.Forms.Button();
             this.ButtonResetForm = new System.Windows.Forms.Button();
+            this.NumericUpDownNumber = new System.Windows.Forms.NumericUpDown();
+            this.LabelNumber = new System.Windows.Forms.Label();
             this.GroupBoxSize.SuspendLayout();
             this.GroupBoxCrustType.SuspendLayout();
             this.GroupBoxToppings.SuspendLayout();
             this.GroupBoxWhereToEat.SuspendLayout();
             this.GroupBoxOrderSummary.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.NumericUpDownNumber)).BeginInit();
             this.SuspendLayout();
             // 
             // GroupBoxSize
@@ -76,7 +79,7 @@
             this.GroupBoxSize.Controls.Add(this.RadioButtonMeduim);
             this.GroupBoxSize.Font = new System.Drawing.Font("Snap ITC", 15F);
             this.GroupBoxSize.ForeColor = System.Drawing.SystemColors.MenuHighlight;
-            this.GroupBoxSize.Location = new System.Drawing.Point(39, 173);
+            this.GroupBoxSize.Location = new System.Drawing.Point(26, 173);
             this.GroupBoxSize.Name = "GroupBoxSize";
             this.GroupBoxSize.Size = new System.Drawing.Size(136, 166);
             this.GroupBoxSize.TabIndex = 0;
@@ -133,7 +136,7 @@
             this.GroupBoxCrustType.Controls.Add(this.RradioButtonThinkCrust);
             this.GroupBoxCrustType.Font = new System.Drawing.Font("Snap ITC", 15F);
             this.GroupBoxCrustType.ForeColor = System.Drawing.SystemColors.MenuHighlight;
-            this.GroupBoxCrustType.Location = new System.Drawing.Point(39, 390);
+            this.GroupBoxCrustType.Location = new System.Drawing.Point(26, 390);
             this.GroupBoxCrustType.Name = "GroupBoxCrustType";
             this.GroupBoxCrustType.Size = new System.Drawing.Size(165, 144);
             this.GroupBoxCrustType.TabIndex = 1;
@@ -181,7 +184,7 @@
             this.GroupBoxToppings.Controls.Add(this.CheckBoxTomatoes);
             this.GroupBoxToppings.Font = new System.Drawing.Font("Snap ITC", 15F);
             this.GroupBoxToppings.ForeColor = System.Drawing.SystemColors.MenuHighlight;
-            this.GroupBoxToppings.Location = new System.Drawing.Point(266, 173);
+            this.GroupBoxToppings.Location = new System.Drawing.Point(253, 173);
             this.GroupBoxToppings.Name = "GroupBoxToppings";
             this.GroupBoxToppings.Size = new System.Drawing.Size(317, 182);
             this.GroupBoxToppings.TabIndex = 2;
@@ -278,7 +281,7 @@
             this.GroupBoxWhereToEat.Controls.Add(this.RadioButtonTakeOut);
             this.GroupBoxWhereToEat.Font = new System.Drawing.Font("Snap ITC", 15F);
             this.GroupBoxWhereToEat.ForeColor = System.Drawing.SystemColors.MenuHighlight;
-            this.GroupBoxWhereToEat.Location = new System.Drawing.Point(266, 390);
+            this.GroupBoxWhereToEat.Location = new System.Drawing.Point(253, 390);
             this.GroupBoxWhereToEat.Name = "GroupBoxWhereToEat";
             this.GroupBoxWhereToEat.Size = new System.Drawing.Size(251, 94);
             this.GroupBoxWhereToEat.TabIndex = 3;
@@ -320,7 +323,7 @@
             this.labelTitle.AutoSize = true;
             this.labelTitle.Font = new System.Drawing.Font("Algerian", 40F, System.Drawing.FontStyle.Bold);
             this.labelTitle.ForeColor = System.Drawing.Color.Maroon;
-            this.labelTitle.Location = new System.Drawing.Point(255, 58);
+            this.labelTitle.Location = new System.Drawing.Point(242, 58);
             this.labelTitle.Name = "labelTitle";
             this.labelTitle.Size = new System.Drawing.Size(532, 60);
             this.labelTitle.TabIndex = 4;
@@ -341,7 +344,7 @@
             this.GroupBoxOrderSummary.Controls.Add(this.LabelSize);
             this.GroupBoxOrderSummary.Font = new System.Drawing.Font("Snap ITC", 15F);
             this.GroupBoxOrderSummary.ForeColor = System.Drawing.SystemColors.MenuHighlight;
-            this.GroupBoxOrderSummary.Location = new System.Drawing.Point(674, 173);
+            this.GroupBoxOrderSummary.Location = new System.Drawing.Point(830, 173);
             this.GroupBoxOrderSummary.Name = "GroupBoxOrderSummary";
             this.GroupBoxOrderSummary.Size = new System.Drawing.Size(329, 361);
             this.GroupBoxOrderSummary.TabIndex = 5;
@@ -463,7 +466,7 @@
             this.ButtonEditForm.BackColor = System.Drawing.Color.DarkCyan;
             this.ButtonEditForm.Enabled = false;
             this.ButtonEditForm.Font = new System.Drawing.Font("Snap ITC", 10F);
-            this.ButtonEditForm.Location = new System.Drawing.Point(343, 564);
+            this.ButtonEditForm.Location = new System.Drawing.Point(330, 564);
             this.ButtonEditForm.Name = "ButtonEditForm";
             this.ButtonEditForm.Size = new System.Drawing.Size(154, 49);
             this.ButtonEditForm.TabIndex = 7;
@@ -475,7 +478,7 @@
             // 
             this.ButtonOrderPizza.BackColor = System.Drawing.Color.ForestGreen;
             this.ButtonOrderPizza.Font = new System.Drawing.Font("Snap ITC", 10F);
-            this.ButtonOrderPizza.Location = new System.Drawing.Point(141, 564);
+            this.ButtonOrderPizza.Location = new System.Drawing.Point(128, 564);
             this.ButtonOrderPizza.Name = "ButtonOrderPizza";
             this.ButtonOrderPizza.Size = new System.Drawing.Size(154, 49);
             this.ButtonOrderPizza.TabIndex = 6;
@@ -487,7 +490,7 @@
             // 
             this.ButtonClose.BackColor = System.Drawing.Color.DarkRed;
             this.ButtonClose.Font = new System.Drawing.Font("Snap ITC", 10F);
-            this.ButtonClose.Location = new System.Drawing.Point(747, 564);
+            this.ButtonClose.Location = new System.Drawing.Point(734, 564);
             this.ButtonClose.Name = "ButtonClose";
             this.ButtonClose.Size = new System.Drawing.Size(154, 49);
             this.ButtonClose.TabIndex = 9;
@@ -499,7 +502,7 @@
             // 
             this.ButtonResetForm.BackColor = System.Drawing.Color.Yellow;
             this.ButtonResetForm.Font = new System.Drawing.Font("Snap ITC", 10F);
-            this.ButtonResetForm.Location = new System.Drawing.Point(545, 564);
+            this.ButtonResetForm.Location = new System.Drawing.Point(532, 564);
             this.ButtonResetForm.Name = "ButtonResetForm";
             this.ButtonResetForm.Size = new System.Drawing.Size(154, 49);
             this.ButtonResetForm.TabIndex = 8;
@@ -507,13 +510,44 @@
             this.ButtonResetForm.UseVisualStyleBackColor = false;
             this.ButtonResetForm.Click += new System.EventHandler(this.ButtonResetForm_Click);
             // 
+            // NumericUpDownNumber
+            // 
+            this.NumericUpDownNumber.Font = new System.Drawing.Font("Snap ITC", 20F);
+            this.NumericUpDownNumber.Location = new System.Drawing.Point(616, 336);
+            this.NumericUpDownNumber.Minimum = new decimal(new int[] {
+            1,
+            0,
+            0,
+            0});
+            this.NumericUpDownNumber.Name = "NumericUpDownNumber";
+            this.NumericUpDownNumber.Size = new System.Drawing.Size(120, 42);
+            this.NumericUpDownNumber.TabIndex = 16;
+            this.NumericUpDownNumber.Value = new decimal(new int[] {
+            1,
+            0,
+            0,
+            0});
+            this.NumericUpDownNumber.ValueChanged += new System.EventHandler(this.NumericUpDownNumber_ValueChanged);
+            // 
+            // LabelNumber
+            // 
+            this.LabelNumber.AutoSize = true;
+            this.LabelNumber.Font = new System.Drawing.Font("Tahoma", 25F);
+            this.LabelNumber.Location = new System.Drawing.Point(618, 292);
+            this.LabelNumber.Name = "LabelNumber";
+            this.LabelNumber.Size = new System.Drawing.Size(138, 41);
+            this.LabelNumber.TabIndex = 17;
+            this.LabelNumber.Text = "Number";
+            // 
             // MakePizza
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(1042, 671);
+            this.ClientSize = new System.Drawing.Size(1184, 671);
+            this.Controls.Add(this.LabelNumber);
+            this.Controls.Add(this.NumericUpDownNumber);
             this.Controls.Add(this.ButtonResetForm);
             this.Controls.Add(this.ButtonClose);
             this.Controls.Add(this.ButtonOrderPizza);
@@ -539,6 +573,7 @@
             this.GroupBoxWhereToEat.PerformLayout();
             this.GroupBoxOrderSummary.ResumeLayout(false);
             this.GroupBoxOrderSummary.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.NumericUpDownNumber)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -579,6 +614,8 @@
         private System.Windows.Forms.Button ButtonOrderPizza;
         private System.Windows.Forms.Button ButtonClose;
         private System.Windows.Forms.Button ButtonResetForm;
+        private System.Windows.Forms.NumericUpDown NumericUpDownNumber;
+        private System.Windows.Forms.Label LabelNumber;
     }
 }
 

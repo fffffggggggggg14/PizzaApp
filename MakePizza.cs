@@ -191,15 +191,18 @@ namespace PizzaApp
         }
 
         private float CalculatingTheTotalPrice() {
-            return UpdatePriceSize() + UpdatePriceCrustType() + UpdatePriceWhereToEat() + UpdatePriceToppings();
-
+            return (UpdatePriceSize() + UpdatePriceCrustType() + UpdatePriceWhereToEat() + UpdatePriceToppings()) * Convert.ToSingle(NumericUpDownNumber.Value);
         }
+
 
         private void UpdateTotalprice() {
             LabelValueTotalPrice.Text = "$" + CalculatingTheTotalPrice();
         }
-
-
+        
+        private void NumericUpDownNumber_ValueChanged(object sender, EventArgs e)
+        {
+            UpdateTotalprice();
+        }
 
         private void RadioButtonSmall_CheckedChanged(object sender, EventArgs e)
         {
@@ -279,17 +282,22 @@ namespace PizzaApp
             UpdateTotalprice();
         }
 
+        private void FreezeForm() {
+            GroupBoxSize.Enabled = false;
+            GroupBoxCrustType.Enabled = false;
+            GroupBoxToppings.Enabled = false;
+            GroupBoxWhereToEat.Enabled = false;
+            ButtonOrderPizza.Enabled = false;
+            LabelNumber.Enabled = false;
+            NumericUpDownNumber.Enabled = false;
+            ButtonEditForm.Enabled = true;
+        }
         private void ButtonOrderPizza_Click(object sender, EventArgs e)
         {
             DialogResult result = MessageBox.Show("Confirm Order", "Confirm", MessageBoxButtons.OKCancel, MessageBoxIcon.Question, MessageBoxDefaultButton.Button1);
             if (result == DialogResult.OK) {
                 MessageBox.Show("Order Placed Successfully", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information, MessageBoxDefaultButton.Button1);
-                GroupBoxSize.Enabled = false;
-                GroupBoxCrustType.Enabled = false;
-                GroupBoxToppings.Enabled = false;
-                GroupBoxWhereToEat.Enabled = false;
-                ButtonOrderPizza.Enabled = false;
-                ButtonEditForm.Enabled = true;
+                FreezeForm();
             }
         }
 
@@ -338,6 +346,8 @@ namespace PizzaApp
             GroupBoxToppings.Enabled = true;
             GroupBoxWhereToEat.Enabled = true;
             ButtonOrderPizza.Enabled = true;
+            LabelNumber.Enabled = true;
+            NumericUpDownNumber.Enabled = true;
             ButtonEditForm.Enabled = false;
 
         }
@@ -347,17 +357,22 @@ namespace PizzaApp
             EditForm();
         }
 
+        private void ResetNumericUpDownNumber() {
+            NumericUpDownNumber.Value = 1;
+        }
         private void ResetForm(){
             ResetSize();
             ResetTypeCrust();
             ResetWhereToEat();
             ResetToppings();
+            ResetNumericUpDownNumber();
         }
         private void ButtonResetForm_Click(object sender, EventArgs e)
         {
             EditForm();
             ResetForm();
         }
+
 
     }
 }
